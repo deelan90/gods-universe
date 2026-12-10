@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "lastSyncedAt": "2026-12-07T18:37:37.745Z",
-  "nextScheduledSyncAt": "2026-12-10T18:37:37.745Z",
+  "lastSyncedAt": "2026-12-10T22:02:12.301Z",
+  "nextScheduledSyncAt": "2026-12-13T22:02:12.301Z",
   "syncIntervalHours": 72,
-  "durationMs": 18871,
+  "durationMs": 21748,
   "counts": {
     "exoplanets": 6448,
     "stars": 6835,
